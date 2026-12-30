@@ -109,26 +109,7 @@ Visit the deployed GitHub Pages application:
 
 **Live Application:** [Add your GitHub Pages URL here]
 
-## 7. Project Structure
-
-```text
-RepTogether/
-│
-├── index.html
-│   └── Main application containing
-│       HTML, CSS and JavaScript
-│
-├── README.md
-│   └── Project documentation
-│
-├── one-page-note.md
-│   └── Product overview and decisions
-│
-└── AI-notes.md
-    └── AI tools, prompts and limitations
-```
-
-## 8. AI Usage and Implementation
+## 7. AI Usage and Implementation
 
 AI assistance was used during the brainstorming, product planning, interface development, and documentation process.
 
@@ -138,7 +119,7 @@ It does not currently connect to a live generative AI API.
 
 The implementation and its limitations are documented in `AI-notes.md`.
 
-## 9. Privacy and Safety
+## 8. Privacy and Safety
 
 - No user registration is required.
 - No passwords or API keys are stored.
@@ -146,7 +127,7 @@ The implementation and its limitations are documented in `AI-notes.md`.
 - Sample friend information is illustrative.
 - The application does not make medical claims or provide medical treatment advice.
 
-## 10. Current Limitations
+## 9. Current Limitations
 
 This is a functional front-end prototype.
 
@@ -159,7 +140,7 @@ The following features can be considered for future development:
 - Optional workout reminders.
 - More workout plans and progress insights.
 
-## 11. Future Improvements
+## 10. Future Improvements
 
 The long-term vision is to make RepTogether a supportive fitness companion that combines intelligent personalization with meaningful social interaction.
 
